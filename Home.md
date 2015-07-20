@@ -2,6 +2,7 @@
 
 This site provides semi-automated documentation of annotation extension relations and their usage, as well as a system for raising tickets to request improvements to these relations and their documentation.  It includes:
 
+* A [tracker](https://github.com/geneontology/annotation_extensions/issues)
 * [Semi-automated documentation of annotation extension relations](https://github.com/geneontology/annotation_extensions/tree/master/doc)
 * [Automated reports of annotation extension usage](https://github.com/geneontology/annotation_extensions/tree/master/annotation_extension_usage_reports) 
 
