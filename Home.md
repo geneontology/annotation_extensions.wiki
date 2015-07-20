@@ -8,9 +8,9 @@ This site provides semi-automated documentation of annotation extension relation
 
 # Introduction to GO annotation extension relations
 
-(Please note that documentation here has a technical focus and may not be complete.  Original documentation still lives on the [GOC wiki]()
+(Please note that documentation here has a technical focus and may not be complete.  Original documentation still lives on the [GOC wiki](http://wiki.geneontology.org/index.php/Annotation_Extension)
 
-Many groups carrying out GO annotation restrict the meaning of GO terms used in annotation using annotation extensions (for full details please see [Publication](). These extend a GO term with a relation and an object class.  So, for example, rather than just asserting that a gene product is involved in 'sodium ion export from cell' a curator can record which cell type this occurs in as: 'occurs in' (some) 'motor neuron'.  Object classes may refer to a wide range of different types including cells, chemicals, proteins, genes, cellular components. 
+Many groups carrying out GO annotation restrict the meaning of GO terms used in annotation using annotation extensions (for full details please see [Huntley et al., 2014](http://www.ncbi.nlm.nih.gov/pubmed/24885854). These extend a GO term with a relation and an object class.  So, for example, rather than just asserting that a gene product is involved in 'sodium ion export from cell' a curator can record which cell type this occurs in as: 'occurs in' (some) 'motor neuron'.  Object classes may refer to a wide range of different types including cells, chemicals, proteins, genes, cellular components. 
  Many of the relations used are also used by other OBO ontologies, and most are used in the full version of the gene ontology [go-plus.owl](http://geneontology.org/page/download-ontology#Currently_available), although some are specific to annotation extension.  Using the same relations as in the full version of GO is critical to the proper interpretation of annotation extensions.  So, a query of a combined for proteins involved in processes occuring in motor neurons can find both the above annotation and annotations to processes that the ontology records as occuring in motor neurons.
 
 
