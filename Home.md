@@ -19,6 +19,8 @@ Object classes may refer to a wide range of different types including cells, che
 
 Most annotation extension relations are shared with the full version of GO, but all have some attached axioms that are specific for annotation extension relations.  We maintain all GO specific relations (but see [#46](https://github.com/geneontology/annotation_extensions/issues/46)), and GO specific axioms on external relations in [gorel-edit.owl](http://viewvc.geneontology.org/viewvc/GO-SVN/trunk/ontology/extensions/gorel-edit.owl?view=log).  This OWL file imports relations from the [obo relations ontology](https://github.com/oborel/obo-relations).  All relations used in annotation extensions are *direct* sub relations (sub objectProperties) of a fake grouping relation 'annotation extension relation' (GOREL_0000001).  A [Jenkins-based build process](http://build.berkeleybop.org/view/GO/job/build-go-relations/) uses the OWL-API module extraction with this relation as a seed, to produce [gorel.obo](http://purl.obolibrary.org/obo/go/extensions/gorel.obo) and [gorel.owl](http://purl.obolibrary.org/obo/go/extensions/gorel.owl).  The nature of module extraction means that these files contain many more relations than are actually used in annotation extensions.  Subsets are used to tag curently valid relations (see below).
 
+![gorel pipeline](https://github.com/geneontology/annotation_extensions/blob/master/doc/gorel-pipeline.png)
+
 ## Annotation tools
 
 The main tool used for anotation extensions (and for annotation more generally) is [Protein2GO](http://www.ebi.ac.uk/seqdb/confluence/display/GOAP/Protein2GO+manual). This displays only valid relations, groups annotation extensions by use and provides crude checks of their usage.  Annotations made used Protein2GO are stored in the GOA database.
@@ -77,6 +79,5 @@ How is this achieved:
 3. Some extra classification under BFO IDs is provided by a mapping table used by the QuickGO code. Ideally this will be replaced by a dynamically provided export of GO including classification under BFO.
 
 DETAILS TO BE CHECKED & REFINED.
-
 
 
