@@ -72,8 +72,8 @@ Interpretation of domain uses the pre-reasoned GO graph and so is semantically r
 
 How is this achieved:
 
-1. A (pseudo) upper ontology, [go-upper.obo](http://viewvc.geneontology.org/viewvc/GO-SVN/trunk/experimental/upper/) is used for basic classification.
-2. [db-xrefs.yaml](https://github.com/geneontology/go-site/blob/master/metadata/db-xrefs.yaml) has mappings from external ID types to types in the upper ontology.
+1. A (pseudo) upper ontology, [go-upper.obo](http://viewvc.geneontology.org/viewvc/GO-SVN/trunk/experimental/upper/), is used for basic classification.
+2. [db-xrefs.yaml](https://github.com/geneontology/go-site/blob/master/metadata/db-xrefs.yaml) has mappings from external ID patterns to types in go-upper.obo.
 3. Some extra classification under BFO IDs is provided by a mapping table used by the QuickGO code. Ideally this will be replaced by a dynamically provided export of GO including classification under BFO.
 
 DETAILS TO BE CHECKED & REFINED.
