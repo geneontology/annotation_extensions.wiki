@@ -64,7 +64,7 @@ A set of subset tags, are used by QuickGO webservices to assess validity for dis
 
 ### local domain and range
 
-(NOTE: this part of the infrastructure is under active development - see #13(https://github.com/geneontology/annotation_extensions/issues/13) for discussion, so this doc may go stale). 
+(NOTE: this part of the infrastructure is under active development - see [#13](https://github.com/geneontology/annotation_extensions/issues/13) for discussion, so this doc may go stale). 
 
 local\_domain and local\_range are annotation properties that allow a closed-world specification of the type of subject (domain) and object (range) allowed in annotation extension relations: If a subject or object class is not known to be a subclass of one of the classes listed in domain and range, then checks will fail. The value of local_domain must be a string consisting of a single OBO ID.  The value of local_domain must a string consisting of a space-separated list of OBO identifiers.
 
