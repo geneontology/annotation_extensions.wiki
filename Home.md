@@ -51,7 +51,7 @@ Annotation extension are checked for consistency/validity via 2 methods:
 
 ### Subsets
 
-A set of subset tags, are used by QuickGO webservices to assess validity for display, for use and to sort relations by usage.  Loading checks are failed if at least one of these is not present (TBC):
+A set of subset tags are used by QuickGO webservices to assess validity for display, for use and to sort relations by usage.  Loading checks are failed if at least one of these is not present (TBC):
 
 * **display\_for\_curators**: Display in the QuickGO graph.
 * extension relations begining with AE_ specificy crude grouping by range. The AE_ prefix is necessary as a way to distinguish subsets to be used for Annotation Extensions from those with other purposes that might come in from imports. A single relation may be in more than one grouping: 
