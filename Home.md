@@ -40,10 +40,11 @@ Annotation extension are checked for consistency/validity via 2 methods:
 * Mostly syntactic checking via QuickGO webservices
   * What content is checked?
      * Annotation extensions made in Protein2GO at the time of annotation, or when old annotations are reloaded.
+       * Old annotations failing checks are NOT loaded.
      * Imported annoations with extensions in GAF/GPAD format.
        * Failing extensions are NOT loaded into the DB.  **All such content is flushed and replaced nightly!**
-     * All annotation extensions in the GOA database - as part of a monthly check
-       * But in this case, a failure results only in a warning, content remains in the DB
+     * All annotation extensions in the GOA database - as part of a monthly check.
+       * But in this case, a failure results only in a warning, content remains in the DB.
   * How is it checked?
      * Is the relation in a known subset? (see below for details)
      * Is usage consistent with local domain and range? (see below for details)
