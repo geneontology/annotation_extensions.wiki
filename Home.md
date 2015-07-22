@@ -31,15 +31,18 @@ The main tool used for anotation extensions (and for annotation more generally) 
 
 Annotation extension are checked for consistency/validity via 2 methods:
 
-* [Jenkins GAF checks](http://build.berkeleybop.org/view/GAF/) include consistency checks on OWL interpretations of annotation extensions (DETAILS & EXAMPLES TBA).
+* [Jenkins GAF checks](http://build.berkeleybop.org/view/GAF/) include consistency checks on OWL interpretations of annotation extensions.  For example, this annotation fails consistency checks because of classification based on OWL domain, combined with a disjointness declaration:
+
+![Annotation Extension Inconsistency example](https://raw.githubusercontent.com/geneontology/annotation_extensions/master/images/GAF_AE_inconsistency_explanation_MGI1.png)
+
 
 * Mostly syntactic checking via QuickGO webservices
   * What content is checked?
-   * Annotation extensions made in Protein2GO at the time of annotation, or when old annotations are reloaded.
-   * Imported annoations with extensions in GAF/GPAD format.
-     * Failing extensions are NOT loaded into the DB.  **All such content is flushed and replaced nightly!**
-   * All annotation extensions in the GOA database - as part of a monthly check
-     * But in this case, a failure results only in a warning, content remains in the DB
+     * Annotation extensions made in Protein2GO at the time of annotation, or when old annotations are reloaded.
+     * Imported annoations with extensions in GAF/GPAD format.
+       * Failing extensions are NOT loaded into the DB.  **All such content is flushed and replaced nightly!**
+     * All annotation extensions in the GOA database - as part of a monthly check
+       * But in this case, a failure results only in a warning, content remains in the DB
   * How is it checked?
      * Is the relation in a known subset? (see below for details)
      * Is usage consistent with local domain and range? (see below for details)
@@ -76,7 +79,7 @@ How is this achieved:
 
 1. A (pseudo) upper ontology, [go-upper.obo](http://viewvc.geneontology.org/viewvc/GO-SVN/trunk/experimental/upper/), is used for basic classification.
 2. [db-xrefs.yaml](https://github.com/geneontology/go-site/blob/master/metadata/db-xrefs.yaml) has mappings from external ID patterns to types in go-upper.obo.
-3. Some extra classification under BFO IDs is provided by a mapping table used by the QuickGO code. Ideally this will be replaced by a dynamically provided export of GO including classification under BFO.
+3. Some extra classification under BFO IDs is provided by a mapping table used by the QuickGO code. Ideally this will be replaced by a dynamically provided export of GO including classification under BFO, or failing that, classification under BFO in GO-upper.obo
 
 DETAILS TO BE CHECKED & REFINED.
 
