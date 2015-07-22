@@ -8,7 +8,7 @@ This site provides semi-automated documentation of annotation extension relation
 
 # Introduction to GO annotation extension relations
 
-(Please note that documentation here has a technical focus and may not be complete.  Original documentation still lives on the [GOC wiki](http://wiki.geneontology.org/index.php/Annotation_Extension)
+(Please note that documentation here has a technical focus and may not be complete.  Original documentation still lives on the [GOC wiki](http://wiki.geneontology.org/index.php/Annotation_Extension))
 
 Many groups carrying out GO annotation restrict the meaning of GO terms used in annotation using annotation extensions (for full details please see [Huntley et al., 2014](http://www.ncbi.nlm.nih.gov/pubmed/24885854)). These extend a GO term with a relation and an object class.  So, for example, rather than just asserting that a gene product is involved in 'sodium ion export from cell' a curator can record which cell type this occurs in as: 'occurs in' (some) 'motor neuron'.  
 
