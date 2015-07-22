@@ -32,7 +32,7 @@ The main tool used for anotation extensions (and for annotation more generally) 
 
 Annotation extension are checked for consistency/validity via 2 methods:
 
-* [Jenkins GAF checks](http://build.berkeleybop.org/view/GAF/) include consistency checks on OWL interpretations of annotation extensions.  For example, this annotation fails consistency checks because of classification based on OWL domain, combined with a disjointness declaration:
+* [Jenkins GAF checks](http://build.berkeleybop.org/view/GAF/) include consistency checks on OWL interpretations of annotation extensions.  For example, this annotation fails consistency checks because of classification based on the OWL domain of the relation used in annotation extension (results_in_maturation_of), combined with a disjointness declaration:
 
 ![Annotation Extension Inconsistency example](https://raw.githubusercontent.com/geneontology/annotation_extensions/master/images/GAF_AE_inconsistency_explanation_MGI1.png)
 
@@ -83,4 +83,3 @@ How is this achieved:
 3. Some extra classification under BFO IDs is provided by a mapping table used by the QuickGO code. Ideally this will be replaced by a dynamically provided export of GO including classification under BFO, or failing that, classification under BFO in GO-upper.obo
 
 DETAILS TO BE CHECKED & REFINED.
-
