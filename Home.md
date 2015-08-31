@@ -37,7 +37,7 @@ Annotation extension are checked for consistency/validity via 2 methods:
 ![Annotation Extension Inconsistency example](https://raw.githubusercontent.com/geneontology/annotation_extensions/master/images/GAF_AE_inconsistency_explanation_MGI1.png)
 
 
-* Mostly syntactic checking via QuickGO webservices
+* QuickGO webservices check (mostly syntactic)
   * What content is checked?
      * Annotation extensions made in Protein2GO at the time of annotation, or when old annotations are reloaded.
        * Old annotations failing checks are NOT loaded.
